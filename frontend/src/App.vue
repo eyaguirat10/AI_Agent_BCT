@@ -708,7 +708,7 @@ export default {
 .question-text {
   font-weight: 600;
   font-size: 1.1rem;
-  color: white;
+  color: #1e293b;
   line-height: 1.5;
 }
 
@@ -717,7 +717,7 @@ export default {
 }
 
 .answer-text {
-  color: white;
+  color: #334155;
   line-height: 1.7;
   margin-bottom: 1rem;
   font-size: 1rem;
@@ -730,7 +730,7 @@ export default {
 
 .answer-bullets li {
   margin: 0.5rem 0;
-  color: white;
+  color: #334155;
   line-height: 1.6;
 }
 
@@ -746,7 +746,7 @@ export default {
   gap: 0.5rem;
   font-size: 1rem;
   font-weight: 600;
-  color: #a6b0c1;
+  color: #64748b;
   margin: 0 0 1rem;
 }
 
@@ -787,7 +787,7 @@ export default {
 }
 
 .source-doc {
-  color: #a6b0c1;
+  color: #334155;
   font-weight: 600;
 }
 
